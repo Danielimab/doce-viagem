@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doce Viagem | Confeitaria Artesanal, Chocolates e Presentes (Projeto Demonstrativo)</title>
+  <meta name="description" content="Doce Viagem: doces artesanais, chocolates finos e presentes personalizados para aniversários, comemorações e momentos especiais. Projeto demonstrativo de portfólio.">
+  <meta name="keywords" content="confeitaria artesanal, brigadeiro gourmet, trufas, chocolates finos, presentes personalizados, doces para festas">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#F5E9DF">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Doce Viagem | Pequenos momentos, grandes experiências">
+  <meta property="og:description" content="Doces artesanais preparados com carinho para transformar momentos especiais em lembranças inesquecíveis.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1549008090-b22ad7d5999f?auto=format&fit=crop&q=70&w=1200&h=630">
+
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Dancing+Script:wght@500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Aviso de projeto demonstrativo -->
+  <div class="demo-bar" id="demoBar" role="note">
+    <p><strong>Projeto demonstrativo.</strong> Marca, produtos, contatos e perfil são fictícios, criados para portfólio.</p>
+    <button class="demo-bar__close" id="demoClose" aria-label="Fechar aviso">&times;</button>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo" aria-label="Doce Viagem, voltar ao início">
+        <img src="assets/img/logo.svg" alt="" width="44" height="44">
+        <span class="logo__text">Doce <em>Viagem</em></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Menu principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#sobre">Sobre</a></li>
+          <li><a class="nav__link" href="#produtos">Produtos</a></li>
+          <li><a class="nav__link" href="#diferenciais">Diferenciais</a></li>
+          <li><a class="nav__link" href="#ocasioes">Ocasiões</a></li>
+          <li><a class="nav__link" href="#instagram">Instagram</a></li>
+          <li><a class="nav__link" href="#contato">Contato</a></li>
+        </ul>
+        <a class="btn btn--primary nav__cta" href="#" data-whatsapp="Olá! Gostaria de fazer um pedido na Doce Viagem." target="_blank" rel="noopener">Fazer pedido</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ============ 1. HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="script reveal">confeitaria artesanal</p>
+          <h1 class="hero__title reveal">Pequenos momentos, <em>grandes experiências.</em></h1>
+          <p class="hero__text reveal">Doces artesanais preparados com carinho para transformar momentos especiais em lembranças inesquecíveis.</p>
+          <div class="hero__actions reveal">
+            <a href="#produtos" class="btn btn--primary">Conheça nossos produtos</a>
+            <a href="#" class="btn btn--outline" data-whatsapp="Olá! Gostaria de fazer um pedido na Doce Viagem." target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+              Faça seu pedido pelo WhatsApp
+            </a>
+          </div>
+          <ul class="hero__badges reveal">
+            <li>100% artesanal</li>
+            <li>Embalagens para presente</li>
+            <li>Sob encomenda</li>
+          </ul>
+        </div>
+
+        <div class="hero__media reveal">
+          <div class="hero__arch">
+            <img src="https://images.unsplash.com/photo-1549008090-b22ad7d5999f?auto=format&fit=crop&q=70&w=900&h=1098"
+                 srcset="https://images.unsplash.com/photo-1549008090-b22ad7d5999f?auto=format&fit=crop&q=70&w=600&h=732 600w, https://images.unsplash.com/photo-1549008090-b22ad7d5999f?auto=format&fit=crop&q=70&w=900&h=1098 900w, https://images.unsplash.com/photo-1549008090-b22ad7d5999f?auto=format&fit=crop&q=70&w=1200&h=1464 1200w"
+                 sizes="(max-width: 960px) 90vw, 46vw"
+                 width="900" height="1098" alt="Trufas artesanais de chocolate com acabamento delicado" fetchpriority="high" decoding="async">
+          </div>
+          <div class="hero__float hero__float--top">
+            <span class="hero__float-icon" aria-hidden="true">♡</span>
+            <span><strong>Feito à mão</strong><small>em pequenos lotes</small></span>
+          </div>
+          <div class="hero__float hero__float--bottom">
+            <strong>+40</strong>
+            <small>sabores autorais</small>
+          </div>
+          <svg class="hero__sprig" viewBox="0 0 120 120" aria-hidden="true"><use href="#i-sprig"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 2. SOBRE ============ -->
+    <section class="section about" id="sobre">
+      <div class="container about__grid">
+        <div class="about__media reveal">
+          <figure class="about__img about__img--main">
+            <img src="https://images.unsplash.com/photo-1572490364833-3b29873fd749?auto=format&fit=crop&q=70&w=700&h=560"
+                 srcset="https://images.unsplash.com/photo-1572490364833-3b29873fd749?auto=format&fit=crop&q=70&w=400&h=320 400w, https://images.unsplash.com/photo-1572490364833-3b29873fd749?auto=format&fit=crop&q=70&w=700&h=560 700w, https://images.unsplash.com/photo-1572490364833-3b29873fd749?auto=format&fit=crop&q=70&w=1000&h=800 1000w"
+                 sizes="(max-width: 640px) 92vw, (max-width: 1100px) 46vw, 30vw"
+                 width="700" height="560" alt="Brigadeiros artesanais organizados em uma bandeja" loading="lazy" decoding="async">
+          </figure>
+          <figure class="about__img about__img--small">
+            <img src="https://images.unsplash.com/photo-1617669490110-0c9585fedc01?auto=format&fit=crop&q=70&w=700&h=560"
+                 srcset="https://images.unsplash.com/photo-1617669490110-0c9585fedc01?auto=format&fit=crop&q=70&w=400&h=320 400w, https://images.unsplash.com/photo-1617669490110-0c9585fedc01?auto=format&fit=crop&q=70&w=700&h=560 700w, https://images.unsplash.com/photo-1617669490110-0c9585fedc01?auto=format&fit=crop&q=70&w=1000&h=800 1000w"
+                 sizes="(max-width: 640px) 92vw, (max-width: 1100px) 46vw, 30vw"
+                 width="700" height="560" alt="Trufas de chocolate em detalhe" loading="lazy" decoding="async">
+          </figure>
+          <span class="about__stamp" aria-hidden="true">
+            <svg viewBox="0 0 100 100"><defs><path id="circle" d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1-76 0"/></defs><text><textPath href="#circle">feito com carinho · feito com carinho ·</textPath></text></svg>
+            <span>♡</span>
+          </span>
+        </div>
+
+        <div class="about__content">
+          <p class="eyebrow reveal">Sobre a marca</p>
+          <h2 class="section__title reveal">Muito mais que doces, <em>experiências para compartilhar.</em></h2>
+          <p class="reveal">A Doce Viagem nasceu da paixão por transformar ingredientes especiais em momentos de felicidade. Cada produto é preparado artesanalmente, com atenção aos detalhes, sabores marcantes e muito carinho.</p>
+          <p class="reveal">Acreditamos que um doce pode levar alguém numa pequena viagem: a uma lembrança de infância, a uma comemoração com amigos ou a um gesto de afeto que fica na memória.</p>
+          <ul class="about__numbers reveal">
+            <li><strong data-count="6">0</strong><span>linhas de produtos</span></li>
+            <li><strong data-count="40" data-prefix="+">0</strong><span>sabores autorais</span></li>
+            <li><strong data-count="100" data-suffix="%">0</strong><span>produção artesanal</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. PRODUTOS ============ -->
+    <section class="section products" id="produtos">
+      <div class="container">
+        <header class="section__header">
+          <p class="eyebrow reveal">Vitrine</p>
+          <h2 class="section__title reveal">Nossos <em>queridinhos</em></h2>
+          <p class="section__lead reveal">Escolha seu doce favorito e consulte disponibilidade, sabores e personalização direto pelo WhatsApp.</p>
+        </header>
+
+        <div class="products__grid">
+          <article class="product reveal">
+            <figure class="product__media">
+              <img src="https://images.unsplash.com/photo-1572299820091-370797da9746?auto=format&fit=crop&q=70&w=700&h=560"
+                 srcset="https://images.unsplash.com/photo-1572299820091-370797da9746?auto=format&fit=crop&q=70&w=400&h=320 400w, https://images.unsplash.com/photo-1572299820091-370797da9746?auto=format&fit=crop&q=70&w=700&h=560 700w, https://images.unsplash.com/photo-1572299820091-370797da9746?auto=format&fit=crop&q=70&w=1000&h=800 1000w"
+                 sizes="(max-width: 640px) 92vw, (max-width: 1100px) 46vw, 30vw"
+                 width="700" height="560" alt="Caixa com brigadeiros artesanais sortidos" loading="lazy" decoding="async">
+              <span class="product__tag">Mais pedido</span>
+            </figure>
+            <div class="product__body">
+              <h3 class="product__name">Caixa Degustação</h3>
+              <p class="product__desc">Seleção de brigadeiros artesanais em sabores clássicos e autorais.</p>
+              <a href="#" class="btn btn--whats" data-product="Caixa Degustação" target="_blank" rel="noopener">
+                <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> Consultar pelo WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <article class="product reveal">
+            <figure class="product__media">
+              <img src="https://images.unsplash.com/photo-1617669490110-0c9585fedc01?auto=format&fit=crop&q=70&w=700&h=560"
+                 srcset="https://images.unsplash.com/photo-1617669490110-0c9585fedc01?auto=format&fit=crop&q=70&w=400&h=320 400w, https://images.unsplash.com/photo-1617669490110-0c9585fedc01?auto=format&fit=crop&q=70&w=700&h=560 700w, https://images.unsplash.com/photo-1617669490110-0c9585fedc01?auto=format&fit=crop&q=70&w=1000&h=800 1000w"
+                 sizes="(max-width: 640px) 92vw, (max-width: 1100px) 46vw, 30vw"
+                 width="700" height="560" alt="Trufas especiais de chocolate com recheios variados" loading="lazy" decoding="async">
+            </figure>
+            <div class="product__body">
+              <h3 class="product__name">Trufas Especiais</h3>
+              <p class="product__desc">Trufas com recheios variados e casquinha de chocolate belga.</p>
+              <a href="#" class="btn btn--whats" data-product="Trufas Especiais" target="_blank" rel="noopener">
+                <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> Consultar pelo WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <article class="product reveal">
+            <figure class="product__media">
+              <img src="https://images.unsplash.com/photo-1610143560214-73f246c30093?auto=format&fit=crop&q=70&w=700&h=560"
+                 srcset="https://images.unsplash.com/photo-1610143560214-73f246c30093?auto=format&fit=crop&q=70&w=400&h=320 400w, https://images.unsplash.com/photo-1610143560214-73f246c30093?auto=format&fit=crop&q=70&w=700&h=560 700w, https://images.unsplash.com/photo-1610143560214-73f246c30093?auto=format&fit=crop&q=70&w=1000&h=800 1000w"
+                 sizes="(max-width: 640px) 92vw, (max-width: 1100px) 46vw, 30vw"
+                 width="700" height="560" alt="Brownie gourmet de chocolate intenso" loading="lazy" decoding="async">
+            </figure>
+            <div class="product__body">
+              <h3 class="product__name">Brownie Gourmet</h3>
+              <p class="product__desc">Brownie úmido com chocolate intenso e casquinha crocante.</p>
+              <a href="#" class="btn btn--whats" data-product="Brownie Gourmet" target="_blank" rel="noopener">
+                <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> Consultar pelo WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <article class="product reveal">
+            <figure class="product__media">
+              <img src="https://images.unsplash.com/photo-1548741487-18d363dc4469?auto=format&fit=crop&q=70&w=700&h=560"
+                 srcset="https://images.unsplash.com/photo-1548741487-18d363dc4469?auto=format&fit=crop&q=70&w=400&h=320 400w, https://images.unsplash.com/photo-1548741487-18d363dc4469?auto=format&fit=crop&q=70&w=700&h=560 700w, https://images.unsplash.com/photo-1548741487-18d363dc4469?auto=format&fit=crop&q=70&w=1000&h=800 1000w"
+                 sizes="(max-width: 640px) 92vw, (max-width: 1100px) 46vw, 30vw"
+                 width="700" height="560" alt="Caixa presente aberta com chocolates finos" loading="lazy" decoding="async">
+              <span class="product__tag">Para presentear</span>
+            </figure>
+            <div class="product__body">
+              <h3 class="product__name">Caixa Presente</h3>
+              <p class="product__desc">Embalagem especial para presentear, com cartão personalizado.</p>
+              <a href="#" class="btn btn--whats" data-product="Caixa Presente" target="_blank" rel="noopener">
+                <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> Consultar pelo WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <article class="product reveal">
+            <figure class="product__media">
+              <img src="https://images.unsplash.com/photo-1559715745-e1b33a271c8f?auto=format&fit=crop&q=70&w=700&h=560"
+                 srcset="https://images.unsplash.com/photo-1559715745-e1b33a271c8f?auto=format&fit=crop&q=70&w=400&h=320 400w, https://images.unsplash.com/photo-1559715745-e1b33a271c8f?auto=format&fit=crop&q=70&w=700&h=560 700w, https://images.unsplash.com/photo-1559715745-e1b33a271c8f?auto=format&fit=crop&q=70&w=1000&h=800 1000w"
+                 sizes="(max-width: 640px) 92vw, (max-width: 1100px) 46vw, 30vw"
+                 width="700" height="560" alt="Morangos selecionados cobertos com chocolate" loading="lazy" decoding="async">
+            </figure>
+            <div class="product__body">
+              <h3 class="product__name">Morangos com Chocolate</h3>
+              <p class="product__desc">Morangos selecionados cobertos com chocolate ao leite ou meio amargo.</p>
+              <a href="#" class="btn btn--whats" data-product="Morangos com Chocolate" target="_blank" rel="noopener">
+                <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> Consultar pelo WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <article class="product reveal">
+            <figure class="product__media">
+              <img src="https://images.unsplash.com/photo-1526081347589-7fa3cb41b4b2?auto=format&fit=crop&q=70&w=700&h=560"
+                 srcset="https://images.unsplash.com/photo-1526081347589-7fa3cb41b4b2?auto=format&fit=crop&q=70&w=400&h=320 400w, https://images.unsplash.com/photo-1526081347589-7fa3cb41b4b2?auto=format&fit=crop&q=70&w=700&h=560 700w, https://images.unsplash.com/photo-1526081347589-7fa3cb41b4b2?auto=format&fit=crop&q=70&w=1000&h=800 1000w"
+                 sizes="(max-width: 640px) 92vw, (max-width: 1100px) 46vw, 30vw"
+                 width="700" height="560" alt="Kit com seleção de chocolates e doces sortidos" loading="lazy" decoding="async">
+            </figure>
+            <div class="product__body">
+              <h3 class="product__name">Kit Celebração</h3>
+              <p class="product__desc">Seleção de doces para momentos especiais e comemorações.</p>
+              <a href="#" class="btn btn--whats" data-product="Kit Celebração" target="_blank" rel="noopener">
+                <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> Consultar pelo WhatsApp
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. DIFERENCIAIS ============ -->
+    <section class="section features" id="diferenciais">
+      <div class="container">
+        <header class="section__header">
+          <p class="eyebrow reveal">Diferenciais</p>
+          <h2 class="section__title reveal">Feito com carinho <em>em cada detalhe.</em></h2>
+        </header>
+
+        <ul class="features__grid">
+          <li class="feature reveal">
+            <span class="feature__icon" aria-hidden="true"><svg><use href="#i-hand"/></svg></span>
+            <h3>Produção artesanal</h3>
+            <p>Cada doce é feito à mão, em pequenos lotes, para garantir frescor e qualidade.</p>
+          </li>
+          <li class="feature reveal">
+            <span class="feature__icon" aria-hidden="true"><svg><use href="#i-leaf"/></svg></span>
+            <h3>Ingredientes selecionados</h3>
+            <p>Chocolate nobre, frutas frescas e matérias-primas escolhidas com cuidado.</p>
+          </li>
+          <li class="feature reveal">
+            <span class="feature__icon" aria-hidden="true"><svg><use href="#i-gift"/></svg></span>
+            <h3>Apresentação especial</h3>
+            <p>Embalagens delicadas que já chegam prontas para encantar quem recebe.</p>
+          </li>
+          <li class="feature reveal">
+            <span class="feature__icon" aria-hidden="true"><svg><use href="#i-heart"/></svg></span>
+            <h3>Personalização</h3>
+            <p>Cores, sabores, tags e cartões pensados para a sua ocasião especial.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 5. OCASIÕES ============ -->
+    <section class="section occasions" id="ocasioes">
+      <div class="container">
+        <header class="section__header">
+          <p class="eyebrow reveal">Ocasiões especiais</p>
+          <h2 class="section__title reveal">Um doce para cada <em>momento.</em></h2>
+          <p class="section__lead reveal">Do presente surpresa à mesa de festa, criamos combinações sob medida para a sua celebração.</p>
+        </header>
+
+        <div class="occasions__grid">
+          <article class="occasion reveal">
+            <img src="https://images.unsplash.com/photo-1701199163528-3503c924e072?auto=format&fit=crop&q=70&w=700&h=910"
+                 srcset="https://images.unsplash.com/photo-1701199163528-3503c924e072?auto=format&fit=crop&q=70&w=400&h=520 400w, https://images.unsplash.com/photo-1701199163528-3503c924e072?auto=format&fit=crop&q=70&w=700&h=910 700w, https://images.unsplash.com/photo-1701199163528-3503c924e072?auto=format&fit=crop&q=70&w=1000&h=1300 1000w"
+                 sizes="(max-width: 960px) 92vw, 32vw"
+                 width="700" height="910" alt="Cupcake com vela faísca para aniversário" loading="lazy" decoding="async">
+            <div class="occasion__overlay">
+              <span class="occasion__num">01</span>
+              <h3>Aniversários</h3>
+              <p>Docinhos, caixas e mimos personalizados para deixar o parabéns ainda mais doce.</p>
+              <a href="#" class="occasion__link" data-whatsapp="Olá! Gostaria de um orçamento de doces para um aniversário.">Pedir orçamento →</a>
+            </div>
+          </article>
+
+          <article class="occasion reveal">
+            <img src="https://images.unsplash.com/photo-1623284060556-37e5ff559dd3?auto=format&fit=crop&q=70&w=700&h=910"
+                 srcset="https://images.unsplash.com/photo-1623284060556-37e5ff559dd3?auto=format&fit=crop&q=70&w=400&h=520 400w, https://images.unsplash.com/photo-1623284060556-37e5ff559dd3?auto=format&fit=crop&q=70&w=700&h=910 700w, https://images.unsplash.com/photo-1623284060556-37e5ff559dd3?auto=format&fit=crop&q=70&w=1000&h=1300 1000w"
+                 sizes="(max-width: 960px) 92vw, 32vw"
+                 width="700" height="910" alt="Caixa em formato de coração com morangos cobertos de chocolate" loading="lazy" decoding="async">
+            <div class="occasion__overlay">
+              <span class="occasion__num">02</span>
+              <h3>Presentes especiais</h3>
+              <p>Datas comemorativas, agradecimentos ou só porque sim: presentes que falam por você.</p>
+              <a href="#" class="occasion__link" data-whatsapp="Olá! Gostaria de montar um presente especial com a Doce Viagem.">Montar presente →</a>
+            </div>
+          </article>
+
+          <article class="occasion reveal">
+            <img src="https://images.unsplash.com/photo-1676818248411-a6f5277309f7?auto=format&fit=crop&q=70&w=700&h=910"
+                 srcset="https://images.unsplash.com/photo-1676818248411-a6f5277309f7?auto=format&fit=crop&q=70&w=400&h=520 400w, https://images.unsplash.com/photo-1676818248411-a6f5277309f7?auto=format&fit=crop&q=70&w=700&h=910 700w, https://images.unsplash.com/photo-1676818248411-a6f5277309f7?auto=format&fit=crop&q=70&w=1000&h=1300 1000w"
+                 sizes="(max-width: 960px) 92vw, 32vw"
+                 width="700" height="910" alt="Mesa de festa decorada com doces em tons de rosa" loading="lazy" decoding="async">
+            <div class="occasion__overlay">
+              <span class="occasion__num">03</span>
+              <h3>Comemorações e eventos</h3>
+              <p>Casamentos, chás, eventos corporativos e confraternizações com doces finos.</p>
+              <a href="#" class="occasion__link" data-whatsapp="Olá! Gostaria de um orçamento de doces para um evento.">Solicitar proposta →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. INSTAGRAM ============ -->
+    <section class="section insta" id="instagram">
+      <div class="container">
+        <header class="section__header">
+          <p class="eyebrow reveal">@doceviagem.demo</p>
+          <h2 class="section__title reveal">Um pouco do nosso <em>universo doce.</em></h2>
+        </header>
+
+        <ul class="insta__grid">
+          <li class="reveal"><a class="insta__item" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Ver publicação no Instagram (perfil fictício)"><img src="https://images.unsplash.com/photo-1549008090-b22ad7d5999f?auto=format&fit=crop&q=70&w=500&h=500"
+                 srcset="https://images.unsplash.com/photo-1549008090-b22ad7d5999f?auto=format&fit=crop&q=70&w=300&h=300 300w, https://images.unsplash.com/photo-1549008090-b22ad7d5999f?auto=format&fit=crop&q=70&w=500&h=500 500w, https://images.unsplash.com/photo-1549008090-b22ad7d5999f?auto=format&fit=crop&q=70&w=700&h=700 700w"
+                 sizes="(max-width: 640px) 46vw, (max-width: 960px) 30vw, 16vw"
+                 width="500" height="500" alt="Trufas de chocolate artesanais" loading="lazy" decoding="async"><span class="insta__hover" aria-hidden="true"><svg><use href="#i-instagram"/></svg></span></a></li>
+          <li class="reveal"><a class="insta__item" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Ver publicação no Instagram (perfil fictício)"><img src="https://images.unsplash.com/photo-1623246123320-0d6636755796?auto=format&fit=crop&q=70&w=500&h=500"
+                 srcset="https://images.unsplash.com/photo-1623246123320-0d6636755796?auto=format&fit=crop&q=70&w=300&h=300 300w, https://images.unsplash.com/photo-1623246123320-0d6636755796?auto=format&fit=crop&q=70&w=500&h=500 500w, https://images.unsplash.com/photo-1623246123320-0d6636755796?auto=format&fit=crop&q=70&w=700&h=700 700w"
+                 sizes="(max-width: 640px) 46vw, (max-width: 960px) 30vw, 16vw"
+                 width="500" height="500" alt="Cupcakes confeitados sobre a mesa" loading="lazy" decoding="async"><span class="insta__hover" aria-hidden="true"><svg><use href="#i-instagram"/></svg></span></a></li>
+          <li class="reveal"><a class="insta__item" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Ver publicação no Instagram (perfil fictício)"><img src="https://images.unsplash.com/photo-1572490364833-3b29873fd749?auto=format&fit=crop&q=70&w=500&h=500"
+                 srcset="https://images.unsplash.com/photo-1572490364833-3b29873fd749?auto=format&fit=crop&q=70&w=300&h=300 300w, https://images.unsplash.com/photo-1572490364833-3b29873fd749?auto=format&fit=crop&q=70&w=500&h=500 500w, https://images.unsplash.com/photo-1572490364833-3b29873fd749?auto=format&fit=crop&q=70&w=700&h=700 700w"
+                 sizes="(max-width: 640px) 46vw, (max-width: 960px) 30vw, 16vw"
+                 width="500" height="500" alt="Bandeja de brigadeiros" loading="lazy" decoding="async"><span class="insta__hover" aria-hidden="true"><svg><use href="#i-instagram"/></svg></span></a></li>
+          <li class="reveal"><a class="insta__item" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Ver publicação no Instagram (perfil fictício)"><img src="https://images.unsplash.com/photo-1764650909534-ebe7b1206466?auto=format&fit=crop&q=70&w=500&h=500"
+                 srcset="https://images.unsplash.com/photo-1764650909534-ebe7b1206466?auto=format&fit=crop&q=70&w=300&h=300 300w, https://images.unsplash.com/photo-1764650909534-ebe7b1206466?auto=format&fit=crop&q=70&w=500&h=500 500w, https://images.unsplash.com/photo-1764650909534-ebe7b1206466?auto=format&fit=crop&q=70&w=700&h=700 700w"
+                 sizes="(max-width: 640px) 46vw, (max-width: 960px) 30vw, 16vw"
+                 width="500" height="500" alt="Caixas de presente com fita dourada" loading="lazy" decoding="async"><span class="insta__hover" aria-hidden="true"><svg><use href="#i-instagram"/></svg></span></a></li>
+          <li class="reveal"><a class="insta__item" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Ver publicação no Instagram (perfil fictício)"><img src="https://images.unsplash.com/photo-1559715745-e1b33a271c8f?auto=format&fit=crop&q=70&w=500&h=500"
+                 srcset="https://images.unsplash.com/photo-1559715745-e1b33a271c8f?auto=format&fit=crop&q=70&w=300&h=300 300w, https://images.unsplash.com/photo-1559715745-e1b33a271c8f?auto=format&fit=crop&q=70&w=500&h=500 500w, https://images.unsplash.com/photo-1559715745-e1b33a271c8f?auto=format&fit=crop&q=70&w=700&h=700 700w"
+                 sizes="(max-width: 640px) 46vw, (max-width: 960px) 30vw, 16vw"
+                 width="500" height="500" alt="Morangos cobertos com chocolate" loading="lazy" decoding="async"><span class="insta__hover" aria-hidden="true"><svg><use href="#i-instagram"/></svg></span></a></li>
+          <li class="reveal"><a class="insta__item" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Ver publicação no Instagram (perfil fictício)"><img src="https://images.unsplash.com/photo-1610143560214-73f246c30093?auto=format&fit=crop&q=70&w=500&h=500"
+                 srcset="https://images.unsplash.com/photo-1610143560214-73f246c30093?auto=format&fit=crop&q=70&w=300&h=300 300w, https://images.unsplash.com/photo-1610143560214-73f246c30093?auto=format&fit=crop&q=70&w=500&h=500 500w, https://images.unsplash.com/photo-1610143560214-73f246c30093?auto=format&fit=crop&q=70&w=700&h=700 700w"
+                 sizes="(max-width: 640px) 46vw, (max-width: 960px) 30vw, 16vw"
+                 width="500" height="500" alt="Brownie de chocolate" loading="lazy" decoding="async"><span class="insta__hover" aria-hidden="true"><svg><use href="#i-instagram"/></svg></span></a></li>
+        </ul>
+
+        <div class="insta__cta reveal">
+          <a href="https://www.instagram.com/" class="btn btn--primary" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg> Visitar perfil
+          </a>
+          <p class="disclaimer">Perfil fictício: o link abre a página inicial do Instagram.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. CONTATO ============ -->
+    <section class="section contact" id="contato">
+      <div class="container">
+        <div class="contact__card reveal">
+          <svg class="contact__sprig contact__sprig--left" viewBox="0 0 120 120" aria-hidden="true"><use href="#i-sprig"/></svg>
+          <svg class="contact__sprig contact__sprig--right" viewBox="0 0 120 120" aria-hidden="true"><use href="#i-sprig"/></svg>
+
+          <p class="script">vamos conversar?</p>
+          <h2 class="section__title">Vamos adoçar seu <em>próximo momento?</em></h2>
+          <p class="section__lead">Conte para a gente a ocasião, a quantidade e o que você imaginou. Nós cuidamos do resto.</p>
+
+          <div class="contact__actions">
+            <a href="#" class="btn btn--whats btn--lg" data-whatsapp="Olá! Vim pelo site e gostaria de fazer um pedido na Doce Viagem." target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> Chamar no WhatsApp
+            </a>
+            <a href="https://www.instagram.com/" class="btn btn--outline btn--lg" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg> @doceviagem.demo
+            </a>
+          </div>
+
+          <ul class="contact__info">
+            <li>
+              <span class="contact__icon" aria-hidden="true"><svg><use href="#i-clock"/></svg></span>
+              <div><strong>Horário de atendimento</strong>Terça a sábado, das 9h às 18h</div>
+            </li>
+            <li>
+              <span class="contact__icon" aria-hidden="true"><svg><use href="#i-pin"/></svg></span>
+              <div><strong>Região de atendimento</strong>Entregas na capital paulista e região metropolitana</div>
+            </li>
+            <li>
+              <span class="contact__icon" aria-hidden="true"><svg><use href="#i-calendar"/></svg></span>
+              <div><strong>Encomendas</strong>Com até 3 dias de antecedência</div>
+            </li>
+          </ul>
+          <p class="disclaimer">Projeto demonstrativo: horários, região e contatos são fictícios.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ 8. RODAPÉ ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#inicio" class="logo" aria-label="Doce Viagem, voltar ao início">
+          <img src="assets/img/logo.svg" alt="" width="44" height="44" loading="lazy">
+          <span class="logo__text">Doce <em>Viagem</em></span>
+        </a>
+        <p>Doces artesanais para presentear, comemorar e compartilhar.</p>
+        <ul class="social" aria-label="Redes sociais">
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-instagram"/></svg></a></li>
+          <li><a href="#" data-whatsapp="Olá! Gostaria de falar com a Doce Viagem." target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#i-whatsapp"/></svg></a></li>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#i-facebook"/></svg></a></li>
+        </ul>
+      </div>
+
+      <nav aria-label="Navegação do rodapé">
+        <h3 class="footer__title">Navegação</h3>
+        <ul class="footer__links">
+          <li><a href="#sobre">Sobre a marca</a></li>
+          <li><a href="#produtos">Produtos</a></li>
+          <li><a href="#ocasioes">Ocasiões</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h3 class="footer__title">Contato</h3>
+        <ul class="footer__links">
+          <li><a href="#" data-whatsapp="Olá! Gostaria de falar com a Doce Viagem." target="_blank" rel="noopener">WhatsApp: (11) 90000-0000</a></li>
+          <li><a href="mailto:contato@doceviagem.exemplo">contato@doceviagem.exemplo</a></li>
+          <li>Terça a sábado, 9h às 18h</li>
+          <li>São Paulo e região</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> Doce Viagem. Todos os direitos reservados.</p>
+      <p class="footer__note"><strong>Projeto demonstrativo de portfólio.</strong> A marca, os produtos, os contatos e o perfil nas redes sociais são fictícios. Fotos: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a>.</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flutuante -->
+  <a class="whats-float" href="#" data-whatsapp="Olá! Vim pelo site e gostaria de fazer um pedido na Doce Viagem." target="_blank" rel="noopener" aria-label="Fazer pedido pelo WhatsApp">
+    <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+  </a>
+
+  <!-- Sprite de ícones -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-whatsapp" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7a.6.6 0 0 0 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.9.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4Z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></g></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.5H16l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3Z"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M12 21c-3.9 0-7-3.1-7-7V9.5a1.5 1.5 0 0 1 3 0V12m0-1V5.5a1.5 1.5 0 0 1 3 0V11m0-6.5V4a1.5 1.5 0 0 1 3 0v7m0-5.5a1.5 1.5 0 0 1 3 0V14c0 3.9-3.1 7-7 7"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M5 19c0-8 5-13 15-14-1 10-6 15-14 15M5 19l7-7"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="8" width="17" height="4" rx="1"/><path d="M5 12v8h14v-8M12 8v12M12 8S10.5 3.5 8 4.5 9 8 12 8Zm0 0s1.5-4.5 4-3.5S15 8 12 8Z"/></g></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.4 12 20 12 20Z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0C18.5 15 12 21 12 21Z"/><circle cx="12" cy="10" r="2.3"/></g></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="4" y="5.5" width="16" height="14" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/></g></symbol>
+    <symbol id="i-sprig" viewBox="0 0 120 120"><g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><path d="M20 105C45 80 70 50 100 15"/><path d="M40 83c-8-2-14-8-15-16 8 1 14 7 15 16Zm0 0c2-8 8-13 16-14-1 8-7 13-16 14ZM58 62c-8-2-14-8-15-16 8 1 14 7 15 16Zm0 0c2-8 8-13 16-14-1 8-7 13-16 14ZM76 42c-7-3-12-9-12-17 8 2 13 8 12 17Zm0 0c3-8 9-12 17-12-2 8-8 12-17 12Z"/><circle cx="100" cy="15" r="3"/></g></symbol>
+  </svg>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
